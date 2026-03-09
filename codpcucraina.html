@@ -136,8 +136,14 @@
         <script>
                 const data = {
 
+                        "2026": {
+                                series: ["BXC"],
+                                models: [{ name: "Model 2021 ->", url: "https://i.ibb.co/2xDyx58/13-b-2-scaled-1.jpg" }
+                                ]
+                        },
+
                         "2025": {
-                                series: ["BXH", "BXE"],
+                                series: ["BXH", "BXE", "BXC"],
                                 models: [{ name: "Model 2021 ->", url: "https://i.ibb.co/2xDyx58/13-b-2-scaled-1.jpg" }
                                 ]
                         },
@@ -247,7 +253,7 @@
                                 models: [{ name: "Model 2002-2006", url: "https://i.ibb.co/xtZJsZnG/07-DL-2002-2005-scaled-1.jpg" }]
                         },
                         "2001": {
-                                series: ["ICA", "XOA", "IHA"],
+                                series: ["ICA", "XOA", "IHA", "XMA"],
                                 models: [{ name: "Model 2000-2001", url: "https://i.ibb.co/Ps77h9Xk/06-DL-2000-2002-scaled-1.jpg" }]
                         },
                         "2000": {
@@ -277,7 +283,7 @@
 
                 const fillYears = () => {
                         const yearSelect = document.getElementById("year");
-                        for (let year = 2025; year >= 1996; year--) {
+                        for (let year = 2026; year >= 1996; year--) {
                                 const option = document.createElement("option");
                                 option.value = year;
                                 option.textContent = year;
